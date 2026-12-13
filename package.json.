@@ -1,0 +1,18 @@
+
+{
+  "name": "chat-live-reaction-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0",
+    "tiktok-live-connector": "^2.6.0"
+  }
+}
